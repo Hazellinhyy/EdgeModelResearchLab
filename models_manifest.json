@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "path": "MNN-Pocket/MNN-Pocket-0.3B-Instruct-Q4_1.gguf",
+      "size_bytes": 191896672,
+      "sha256": "a281c127e388b16537fd3f5d31ab32d3f87739e6dc514ac1093c80d9eac8d097",
+      "source": "https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B-GGUF",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "MiniCPM4/MiniCPM4-0.5B.Q4_K_M.gguf",
+      "size_bytes": 278689216,
+      "sha256": "c77c0e149683e2d29c5537128b7679fa7e3c6205c91021dc11f465b9424ac231",
+      "source": "https://huggingface.co/openbmb/MiniCPM4-0.5B",
+      "license": "Unverified"
+    },
+    {
+      "path": "Qwen3-0.6B/Qwen3-0.6B-Q4_K_M.gguf",
+      "size_bytes": 484220416,
+      "sha256": "263ed069548f33ed42330f90f6dfec777733bff5db3bdf07f0f26b0943602d69",
+      "source": "https://huggingface.co/Qwen/Qwen3-0.6B",
+      "license": "Unverified"
+    },
+    {
+      "path": "Qwen3.5-0.8B/Qwen_Qwen3.5-0.8B-Q4_K_M.gguf",
+      "size_bytes": 579615840,
+      "sha256": "fb044e93939a70469c905781334f5de1e6c8b608ced6cbc8c9249bd4127d9526",
+      "source": "https://huggingface.co/bartowski/Qwen_Qwen3.5-0.8B-GGUF",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "Qwen3.5-0.8B/mmproj-Qwen_Qwen3.5-0.8B-bf16.gguf",
+      "size_bytes": 207346400,
+      "sha256": "bc03706f1efeb7c7b819cbbe4d9f07a2c86980e697ea92c4f4b00a3c130b2a70",
+      "source": "https://huggingface.co/bartowski/Qwen_Qwen3.5-0.8B-GGUF",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "Z-Image-Turbo/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "size_bytes": 2497281120,
+      "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+      "source": "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "Z-Image-Turbo/split_files/vae/ae.safetensors",
+      "size_bytes": 335304388,
+      "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38",
+      "source": "https://huggingface.co/Comfy-Org/Z-Image-Turbo",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "Z-Image-Turbo/z_image_turbo-Q3_K.gguf",
+      "size_bytes": 3143559104,
+      "sha256": "4b44bdaa7814f20d7cf144e3939bd93aa32f50660204dd0c2aea5c5376232980",
+      "source": "https://huggingface.co/leejet/Z-Image-Turbo-GGUF",
+      "license": "Apache-2.0"
+    }
+  ]
+}

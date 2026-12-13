@@ -1,0 +1,76 @@
+benchmarks:
+  ceval-valid:
+    task: ceval-valid
+    family: Chinese knowledge
+    metric: acc
+    official: true
+    protocol: lm-evaluation-harness
+    source: https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/ceval
+    notes: Validation split, not hidden test. Use same few-shot protocol for all models.
+  cmmlu:
+    task: cmmlu
+    family: Chinese knowledge and reasoning
+    metric: acc
+    official: true
+    protocol: lm-evaluation-harness
+    source: https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/cmmlu
+  mmlu_pro:
+    task: mmlu_pro
+    family: Multidisciplinary reasoning
+    metric: acc
+    official: true
+    protocol: lm-evaluation-harness
+    source: https://github.com/TIGER-Lab/MMLU-Pro
+    availability_check: Run `lm-eval ls tasks | grep mmlu_pro`.
+  gpqa_diamond:
+    task: gpqa_diamond
+    family: Graduate science QA
+    metric: acc
+    official: true
+    protocol: lm-evaluation-harness
+    source: https://github.com/Idavidrein/gpqa
+    availability_check: Run `lm-eval ls tasks | grep gpqa`.
+  ifeval:
+    task: ifeval
+    family: Instruction following
+    metric: prompt_level_strict_acc
+    official: true
+    protocol: lm-evaluation-harness
+    source: https://github.com/google-research/google-research/tree/master/instruction_following_eval
+    notes: Original IFEval protocol; do not label as IFEval-zh.
+  gsm8k:
+    task: gsm8k
+    family: Math reasoning
+    metric: exact_match
+    official: true
+    protocol: lm-evaluation-harness
+    source: https://github.com/openai/grade-school-math
+  bbh:
+    task: bbh
+    family: Reasoning
+    metric: exact_match
+    official: true
+    protocol: lm-evaluation-harness
+    source: https://github.com/suzgunmirac/BIG-Bench-Hard
+  humaneval:
+    task: humaneval
+    family: Code generation
+    metric: pass@1
+    official: true
+    protocol: lm-evaluation-harness
+    source: https://github.com/openai/human-eval
+  mbpp:
+    task: mbpp
+    family: Code generation
+    metric: pass@1
+    official: true
+    protocol: lm-evaluation-harness
+    source: https://github.com/google-research/google-research/tree/master/mbpp
+  ifeval_zh_external:
+    task: ifeval_zh_external
+    family: Chinese instruction following
+    metric: must_be_defined_by_protocol
+    official: false
+    protocol: external
+    source: https://github.com/google-research/google-research/tree/master/instruction_following_eval
+    notes: Chinese translations/checkers differ across papers. Register exact dataset revision, translated prompts and checker commit before comparing. Not wired to upstream IFEval task by default.

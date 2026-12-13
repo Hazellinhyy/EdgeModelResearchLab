@@ -1,0 +1,11 @@
+# 替换为本地 MLX 模型目录和自有已审核数据目录。
+model: ./models/base-mlx
+data: ./data/processed/sft
+optimizer: adam
+learning_rate: 1.0e-5
+iters: 1000
+batch_size: 1
+max_seq_length: 2048
+steps_per_report: 10
+steps_per_eval: 100
+save_every: 100

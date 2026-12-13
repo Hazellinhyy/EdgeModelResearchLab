@@ -1,0 +1,59 @@
+ceval:
+  scorer: "官方题目标签逐题比较 · Accuracy（本地 ABCD 协议）"
+  name: C-Eval
+  revision: 617524a00b307ff6f9933702f724131fe12ca7ce
+  source: https://huggingface.co/datasets/ceval/ceval-exam
+  repo: ceval/ceval-exam
+  splits: [val, test]
+  subjects: 52
+  counts: {val: 1346, test: 12342}
+cmmlu:
+  scorer: "官方题目标签逐题比较 · 总体及分科 Accuracy"
+  name: CMMLU
+  revision: d6e7b716d8ac694f38969a6c0407437d1fded799
+  source: https://github.com/haonan-li/CMMLU
+  splits: [test]
+  subjects: 67
+  counts: {test: 11582}
+mgsm:
+  scorer: "本地最终行数值匹配 · Exact Match / Accuracy"
+  name: MGSM 中文
+  revision: 8dc8513fad878603d7db6b94eae7bd76bd235bdd
+  source: https://huggingface.co/datasets/yuntian-deng/mgsm
+  repo: yuntian-deng/mgsm
+  rows: 250
+  splits: [test]
+lcsts:
+  scorer: "Google rouge-score · 逐字符 ROUGE-1/2/L"
+  name: LCSTS
+  source: https://huggingface.co/datasets/suolyer/lcsts
+  repo: suolyer/lcsts
+  revision: 50861611e70ce131503a65ee7cfa3b0297fb447e
+  file: test.json
+  rows: 725
+  splits: [test]
+cluener:
+  scorer: "本地实体与字符索引精确匹配 · Precision / Recall / F1"
+  name: CLUENER2020
+  source: https://github.com/CLUEbenchmark/CLUENER2020
+  archive: https://storage.googleapis.com/cluebenchmark/tasks/cluener_public.zip
+  revision: 6dcc30e233034ecd91675182db690be187e61c5a3b5e96bf9f6b971ba8f132fa
+  members:
+    dev.json: dev.jsonl
+  rows: 1343
+  splits: [dev]
+duie:
+  scorer: "本地严格 SPO 匹配 · Precision / Recall / F1（与上游别名协议独立）"
+  name: DuIE 2.0
+  source: https://aistudio.baidu.com/datasetdetail/143146
+  archive: https://dataset-bj.cdn.bcebos.com/qianyan/DuIE_2_0.zip
+  revision: df223b18f3bd0fe19a61d18d7d59a22cd3f145c342c58470e93851bb4d1b40ed
+  members:
+    DuIE_2_0/dev.json: dev.jsonl
+    DuIE_2_0/schema.json: schema.jsonl
+  splits: [dev]
+ifeval-zh:
+  scorer: "中文 Checker 未验证"
+  name: IFEval-zh
+  source: https://huggingface.co/datasets/google/IFEval
+  splits: []

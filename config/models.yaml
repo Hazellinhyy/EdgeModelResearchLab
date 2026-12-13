@@ -1,0 +1,31 @@
+# Optional metadata. Any local GGUF/HF directory is auto-discovered without registration.
+models:
+  - id: mnn-pocket-0.3b-q4_1
+    display_name: MNN-Pocket-0.3B-Instruct-Q4_1
+    source: taobao-mnn/MNN-Pocket-0.3B-GGUF
+    filename: MNN-Pocket-0.3B-Instruct-Q4_1.gguf
+    expected_size_mb: 192
+    params: 0.3B
+    quantization: QAT Q4_1
+    languages: [zh, en]
+    role: compact-general-baseline
+    notes: Official report includes QAT INT4 scores; re-run locally before claiming reproduction.
+  - id: minicpm4-0.5b
+    display_name: MiniCPM4-0.5B
+    source: OpenBMB/MiniCPM4-0.5B
+    params: 0.5B
+    languages: [zh, en]
+    role: chinese-knowledge-comparison
+    notes: Add your chosen GGUF file under models/ and scanner will discover it.
+  - id: qwen3-0.6b
+    display_name: Qwen3-0.6B
+    source: Qwen/Qwen3-0.6B
+    params: 0.6B
+    languages: [zh, en]
+    role: student-baseline
+  - id: lfm2.5-1.2b
+    display_name: LFM2.5-1.2B-Instruct
+    source: LiquidAI/LFM2.5-1.2B-Instruct
+    params: 1.2B
+    languages: [zh, en]
+    role: teacher-candidate

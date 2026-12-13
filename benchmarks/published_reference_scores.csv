@@ -1,0 +1,32 @@
+model,quantization,benchmark,score,score_unit,source,protocol_note
+MNN-Pocket-0.3B,BF16,Average,50.00,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table; follow report protocol
+MNN-Pocket-0.3B,QAT-INT4,Average,49.59,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table; QAT W4A16
+MNN-Pocket-0.3B,BF16,C-Eval,38.86,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+MNN-Pocket-0.3B,QAT-INT4,C-Eval,40.27,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+MNN-Pocket-0.3B,BF16,CMMLU,40.11,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+MNN-Pocket-0.3B,QAT-INT4,CMMLU,39.65,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+MNN-Pocket-0.3B,BF16,MMLU-Redux,44.00,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+MNN-Pocket-0.3B,QAT-INT4,MMLU-Redux,43.40,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+MNN-Pocket-0.3B,BF16,BBH,47.38,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+MNN-Pocket-0.3B,QAT-INT4,BBH,46.63,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+MNN-Pocket-0.3B,BF16,IFEval,73.20,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table; original IFEval protocol per report
+MNN-Pocket-0.3B,QAT-INT4,IFEval,74.12,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+MNN-Pocket-0.3B,BF16,IFEval-zh,74.59,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Model-reported Chinese localized protocol; not interchangeable with original IFEval
+MNN-Pocket-0.3B,QAT-INT4,IFEval-zh,72.49,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Model-reported Chinese localized protocol; not interchangeable with original IFEval
+MNN-Pocket-0.3B,BF16,GSM8K,54.36,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+MNN-Pocket-0.3B,QAT-INT4,GSM8K,52.84,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+MNN-Pocket-0.3B,BF16,MGSM-zh,51.20,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Model-reported Chinese multilingual math protocol
+MNN-Pocket-0.3B,QAT-INT4,MGSM-zh,48.80,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Model-reported Chinese multilingual math protocol
+MNN-Pocket-0.3B,BF16,MATH500,35.40,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+MNN-Pocket-0.3B,QAT-INT4,MATH500,35.40,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+MNN-Pocket-0.3B,BF16,HumanEval,53.66,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+MNN-Pocket-0.3B,QAT-INT4,HumanEval,53.66,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+MNN-Pocket-0.3B,BF16,MBPP,37.20,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+MNN-Pocket-0.3B,QAT-INT4,MBPP,38.20,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Official model-card comparison table
+Qwen3-0.6B,reference,MMLU-Redux,51.63,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Same comparison table; do not mix with unrelated protocols
+Qwen3-0.6B,reference,C-Eval,44.06,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Same comparison table
+Qwen3-0.6B,reference,CMMLU,44.50,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Same comparison table
+Qwen3-0.6B,reference,IFEval-zh,50.35,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Model-reported Chinese localized protocol; not interchangeable with original IFEval
+MiniCPM4-0.5B,reference,C-Eval,67.98,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Same comparison table
+MiniCPM4-0.5B,reference,CMMLU,66.04,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Same comparison table
+MiniCPM4-0.5B,reference,IFEval-zh,30.30,percent,https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B,Model-reported Chinese localized protocol; not interchangeable with original IFEval

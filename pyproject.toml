@@ -1,0 +1,35 @@
+[project]
+name = "edge-model-research-lab"
+version = "0.1.0"
+description = "Local text and multimodal model experiments"
+readme = "README_CN.md"
+requires-python = ">=3.11,<3.15"
+
+[dependency-groups]
+core = [
+    "streamlit==1.68.0",
+    "pandas==2.3.3; python_version < '3.12'",
+    "pandas==3.1.2; python_version >= '3.12'",
+    "pyyaml==6.0.4",
+    "requests==2.34.2",
+    "huggingface-hub==2.7.0",
+    "gguf==0.19.0",
+    "psutil==7.2.2",
+    "pillow==13.0.0",
+]
+benchmark = [{include-group = "core"}, "pyarrow==26.0.1", "rouge-score==0.1.2"]
+training = [
+    {include-group = "core"},
+    "mlx-lm==0.32.2; sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
+# Vision and image generation share the core image stack. Their inference binaries are external.
+vision = [{include-group = "core"}]
+image-generation = [{include-group = "core"}]
+dev = [{include-group = "benchmark"}, "pytest==9.2.0", "ruff==0.17.7"]
+
+[tool.uv]
+package = false
+default-groups = ["core"]
+
+[tool.ruff]
+extend-exclude = [".venv-uv*", "dist", "results", "logs", "data", "models"]
